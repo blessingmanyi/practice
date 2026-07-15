@@ -1,0 +1,230 @@
+
+.navigation-bar{
+display: flex;
+
+justify-content: space-evenly;
+font-family: sans-serif;
+font-size: 30px;
+align-items: center;
+color: white;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-right: 50px;
+    font-size: 20px;
+}
+.content{
+    
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    gap: 50px; 
+    margin-bottom: 0px;
+    margin-top: 100px;
+}
+button{
+    background-color: rgb(217, 217, 97);
+    border:none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 50px;
+    padding-left: 50px;
+    border-radius: 10px;
+}
+body{
+    color:black;
+    background-color: rgb(21, 21, 53);
+}
+ion-icon{
+    margin-right: 600px;
+}
+.first{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    padding-bottom: 0px;
+
+}
+#button{
+    margin-right: 50%;
+}
+
+/* div section */
+
+   
+#pic{
+ width: 20%;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid blue;
+    background: url(./200.jpeg);
+    border-radius: 50%;
+    background-size: cover;
+    border: none;
+}
+#p{
+    width: 300px;
+    height:250px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid blue;
+    background: url(./100.jpeg);
+    background-size:cover ;
+    border: none;
+}
+#e{
+    
+    width: 300px;
+    height:250px;
+    background-color: white;
+    border: 1px solid blue;
+    background: url(./300.jpeg);
+    background-size:cover ;
+    border: none;
+}
+
+
+ #j{
+    
+    width: 300px;
+    height:250px;
+    background-color: white;
+    border: 1px solid blue;
+    background: url(./download.jpg);
+    background-size:cover ;
+    border: none;
+}
+
+
+h1{
+    font-size: 50px;
+    color: white;
+}
+h2{
+    margin-left: 500px;
+    margin-bottom: 0px;
+    font-size: 40px;
+    color: white;
+}
+h3{
+  margin-left: 500px;   
+    font-size: 40px;
+    color: white;
+}
+.third{
+    height:250px;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    gap: 50px; 
+color: white;
+align-items: center;
+position: relative;
+}
+#man{
+    width: 20%;
+    height:200px;
+    border: 1px solid black;
+    background-color: black;
+}
+#woman{
+    width: 20%;
+    height:200px;
+    border: 1px solid black;
+    background-color: black;
+}
+#boy{
+    width: 20%;
+    height:200px;
+    border: 1px solid black;
+    background-color: black;
+}
+#girl{
+    width: 20%;
+    height:200px;
+    border: 1px solid black;
+    background-color: black;
+}
+.ion{
+    position: absolute;
+    left: 13%;
+    top: 21%;
+
+}
+#icon{
+
+    position: absolute;
+    left: 85%;
+    top: 21%;
+}
+#iron{
+    
+    position: absolute;
+    right: 14%;
+    top: 21%;
+}
+#lorem{
+    
+    position: absolute;
+    left: 61%;
+    top: 21%;
+}
+
+#hc{
+    position: absolute;
+     top: 25%;
+     left: 10%;
+}
+#html{
+     position: absolute;
+     top: 40%;
+     left: 7%;
+}
+#java{
+    position: absolute;
+    top: 25%;
+    left:34%;
+}
+#script{
+      position: absolute;
+      top: 40%;
+      left: 31%;
+}
+#data{
+  position: absolute;
+  left: 60%;
+  top: 25%;
+
+}
+#base{
+  position: absolute;
+  top: 40%;
+    left: 56%;
+}
+#cpro{
+position: absolute;
+ top: 25%;
+ left: 80%;
+}
+#program{
+position: absolute;
+ top: 37%;
+ left: 80%;
+}
+.paragraph{
+    margin-left: 35%;
+    font-family: italic;
+    font-size: 20px;
+    color: white;
+}
+.button{
+    margin-left: 40%;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+form{
+    width: 30px;
+    margin-left: 44%;
+    margin-top: 20px;
+}
